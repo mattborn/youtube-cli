@@ -1,0 +1,18 @@
+{
+  "name": "youtube-cli",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Matt Born",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "auth": "node auth.js",
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "googleapis": "^164.1.0"
+  }
+}
